@@ -6,23 +6,20 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Sâmbătă, 28 noiembrie
-
-- `18:00` [MENtalks UNFILTERED: CLUJ](https://lu.ma/2xeyjs7n)  
-  <sub>MENtalks · 38 de participanți</sub>
-
 ### Duminică, 29 noiembrie
 
 - `10:00` [Tura de duminică Cluj](https://lu.ma/3g57nh1u)  
-  <sub>Andrei Catinas</sub>
+  <sub>Andrei Catinas · 4 participanți</sub>
 
 ### Luni, 30 noiembrie
 
 - `09:00` [HOT FOR FOMO \| EcoTrail Shakeout Run](https://lu.ma/7thv5mem)  
-  <sub>Hot Girl Run Club · 23 de participanți</sub>
+  <sub>Hot Girl Run Club · 24 de participanți</sub>
 
 ### Vineri, 4 decembrie
 
+- `09:00` [LiT Unfiltered #9](https://lu.ma/litunfiltered9)  
+  <sub>Bogdan Popescu</sub>
 - `19:00` [Lansare carte Spețe Imobiliare \| 4 Decembrie \| Founders Hive în Cluj-Napoca](https://lu.ma/5e5lm1gg)  
   <sub>Adrian · 16 participanți</sub>
 
@@ -45,11 +42,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-28)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-29)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-28)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-29)
 
 ## Despre
 
@@ -61,4 +58,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 28 noiembrie 2026*
+*Actualizat: 29 noiembrie 2026*
