@@ -6,11 +6,6 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Duminică, 29 noiembrie
-
-- `10:00` [Tura de duminică Cluj](https://lu.ma/3g57nh1u)  
-  <sub>Andrei Catinas · 4 participanți</sub>
-
 ### Luni, 30 noiembrie
 
 - `09:00` [HOT FOR FOMO \| EcoTrail Shakeout Run](https://lu.ma/7thv5mem)  
@@ -42,11 +37,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-29)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-30)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-29)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-30)
 
 ## Despre
 
@@ -58,4 +53,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 29 noiembrie 2026*
+*Actualizat: 30 noiembrie 2026*
