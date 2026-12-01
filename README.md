@@ -6,11 +6,6 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Luni, 30 noiembrie
-
-- `09:00` [HOT FOR FOMO \| EcoTrail Shakeout Run](https://lu.ma/7thv5mem)  
-  <sub>Hot Girl Run Club · 24 de participanți</sub>
-
 ### Vineri, 4 decembrie
 
 - `09:00` [LiT Unfiltered #9](https://lu.ma/litunfiltered9)  
@@ -21,7 +16,7 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Luni, 7 decembrie
 
 - `19:00` [Cluj Tech Mixer : December Edition](https://lu.ma/1qmw55tw)  
-  <sub>neomixers by ▲promocrat · 51 de participanți</sub>
+  <sub>neomixers by ▲promocrat · 55 de participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -37,11 +32,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-11-30)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-01)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-11-30)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-01)
 
 ## Despre
 
@@ -53,4 +48,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 30 noiembrie 2026*
+*Actualizat: 1 decembrie 2026*
