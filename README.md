@@ -11,12 +11,18 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 - `09:00` [LiT Unfiltered #9](https://lu.ma/litunfiltered9)  
   <sub>Bogdan Popescu</sub>
 - `19:00` [Lansare carte Spețe Imobiliare \| 4 Decembrie \| Founders Hive în Cluj-Napoca](https://lu.ma/5e5lm1gg)  
-  <sub>Adrian · 16 participanți</sub>
+  <sub>Adrian · 17 participanți</sub>
+
+### Duminică, 6 decembrie
+
+- `10:00` [Tura de duminică Cluj](https://lu.ma/jdpb7mw4)  
+  <sub>Andrei Catinas · 1 participant</sub>
 
 ### Luni, 7 decembrie
 
+- `10:00` [#SăptămânaConștientizării: Reality Check](https://lu.ma/cr3qt3ij)
 - `19:00` [Cluj Tech Mixer : December Edition](https://lu.ma/1qmw55tw)  
-  <sub>neomixers by ▲promocrat · 55 de participanți</sub>
+  <sub>neomixers by ▲promocrat · 57 de participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -26,17 +32,22 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Vineri, 11 decembrie
 
 - `09:00` [YakeBot la Cluj – Stoma Robotics Live](https://lu.ma/rlyzlup1)  
-  <sub>Stoma Robotics</sub>
+  <sub>Stoma Robotics · 31 de participanți</sub>
+
+### Duminică, 13 decembrie
+
+- `10:00` [Tura de duminică Cluj](https://lu.ma/hh92u5ls)  
+  <sub>Andrei Catinas · 2 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-02)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-03)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-02)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-03)
 
 ## Despre
 
@@ -48,4 +59,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 2 decembrie 2026*
+*Actualizat: 3 decembrie 2026*
