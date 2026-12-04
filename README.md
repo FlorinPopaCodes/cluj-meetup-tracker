@@ -11,7 +11,7 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 - `09:00` [LiT Unfiltered #9](https://lu.ma/litunfiltered9)  
   <sub>Bogdan Popescu</sub>
 - `19:00` [Lansare carte Spețe Imobiliare \| 4 Decembrie \| Founders Hive în Cluj-Napoca](https://lu.ma/5e5lm1gg)  
-  <sub>Adrian · 17 participanți</sub>
+  <sub>Adrian · 19 participanți</sub>
 
 ### Duminică, 6 decembrie
 
@@ -22,7 +22,12 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 - `10:00` [#SăptămânaConștientizării: Reality Check](https://lu.ma/cr3qt3ij)
 - `19:00` [Cluj Tech Mixer : December Edition](https://lu.ma/1qmw55tw)  
-  <sub>neomixers by ▲promocrat · 57 de participanți</sub>
+  <sub>neomixers by ▲promocrat · 69 de participanți</sub>
+
+### Marți, 8 decembrie
+
+- `18:30` [Întâlnire InvestClub final de 2026 @ HUB-ul Investitorilor la bursă din Cluj Napoca](https://lu.ma/jrkqgbd1)  
+  <sub>Paul Maior · 3 participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -43,11 +48,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-03)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-04)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-03)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-04)
 
 ## Despre
 
@@ -59,4 +64,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 3 decembrie 2026*
+*Actualizat: 4 decembrie 2026*
