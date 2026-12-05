@@ -6,28 +6,28 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Vineri, 4 decembrie
-
-- `09:00` [LiT Unfiltered #9](https://lu.ma/litunfiltered9)  
-  <sub>Bogdan Popescu</sub>
-- `19:00` [Lansare carte Spețe Imobiliare \| 4 Decembrie \| Founders Hive în Cluj-Napoca](https://lu.ma/5e5lm1gg)  
-  <sub>Adrian · 19 participanți</sub>
-
 ### Duminică, 6 decembrie
 
 - `10:00` [Tura de duminică Cluj](https://lu.ma/jdpb7mw4)  
   <sub>Andrei Catinas · 1 participant</sub>
+- `11:00` [HOT GIRL SUNDAY RUN](https://lu.ma/za038nfw)  
+  <sub>Hot Girl Run Club · 10 participanți</sub>
 
 ### Luni, 7 decembrie
 
 - `10:00` [#SăptămânaConștientizării: Reality Check](https://lu.ma/cr3qt3ij)
 - `19:00` [Cluj Tech Mixer : December Edition](https://lu.ma/1qmw55tw)  
-  <sub>neomixers by ▲promocrat · 69 de participanți</sub>
+  <sub>neomixers by ▲promocrat · 78 de participanți</sub>
 
 ### Marți, 8 decembrie
 
 - `18:30` [Întâlnire InvestClub final de 2026 @ HUB-ul Investitorilor la bursă din Cluj Napoca](https://lu.ma/jrkqgbd1)  
   <sub>Paul Maior · 3 participanți</sub>
+
+### Miercuri, 9 decembrie
+
+- `19:00` [HOT GIRL CHRISTMAS HANGOUT](https://lu.ma/quz5dozv)  
+  <sub>Hot Girl Run Club · 4 participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -44,15 +44,20 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 - `10:00` [Tura de duminică Cluj](https://lu.ma/hh92u5ls)  
   <sub>Andrei Catinas · 2 participanți</sub>
 
+### Miercuri, 16 decembrie
+
+- `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
+  <sub>Centrul de Cultura Urbana · 27 de participanți</sub>
+
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-04)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-05)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-04)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-05)
 
 ## Despre
 
@@ -64,4 +69,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 4 decembrie 2026*
+*Actualizat: 5 decembrie 2026*
