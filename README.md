@@ -9,15 +9,15 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Duminică, 6 decembrie
 
 - `10:00` [Tura de duminică Cluj](https://lu.ma/jdpb7mw4)  
-  <sub>Andrei Catinas · 1 participant</sub>
+  <sub>Andrei Catinas · 3 participanți</sub>
 - `11:00` [HOT GIRL SUNDAY RUN](https://lu.ma/za038nfw)  
-  <sub>Hot Girl Run Club · 10 participanți</sub>
+  <sub>Hot Girl Run Club · 12 participanți</sub>
 
 ### Luni, 7 decembrie
 
 - `10:00` [#SăptămânaConștientizării: Reality Check](https://lu.ma/cr3qt3ij)
 - `19:00` [Cluj Tech Mixer : December Edition](https://lu.ma/1qmw55tw)  
-  <sub>neomixers by ▲promocrat · 78 de participanți</sub>
+  <sub>neomixers by ▲promocrat · 79 de participanți</sub>
 
 ### Marți, 8 decembrie
 
@@ -27,7 +27,7 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Miercuri, 9 decembrie
 
 - `19:00` [HOT GIRL CHRISTMAS HANGOUT](https://lu.ma/quz5dozv)  
-  <sub>Hot Girl Run Club · 4 participanți</sub>
+  <sub>Hot Girl Run Club · 14 participanți</sub>
 
 ### Joi, 10 decembrie
 
@@ -47,17 +47,22 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Miercuri, 16 decembrie
 
 - `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
-  <sub>Centrul de Cultura Urbana · 27 de participanți</sub>
+  <sub>Centrul de Cultura Urbana · 31 de participanți</sub>
+
+### Duminică, 20 decembrie
+
+- `10:00` [Tura de duminică Cluj](https://lu.ma/mqy7b4i7)  
+  <sub>Andrei Catinas · 2 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-05)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-06)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-05)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-06)
 
 ## Despre
 
@@ -69,4 +74,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 5 decembrie 2026*
+*Actualizat: 6 decembrie 2026*
