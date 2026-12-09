@@ -6,11 +6,6 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Marți, 8 decembrie
-
-- `18:30` [Întâlnire InvestClub final de 2026 @ HUB-ul Investitorilor la bursă din Cluj Napoca](https://lu.ma/jrkqgbd1)  
-  <sub>Paul Maior · 8 participanți</sub>
-
 ### Miercuri, 9 decembrie
 
 - `19:00` [HOT GIRL CHRISTMAS HANGOUT](https://lu.ma/quz5dozv)  
@@ -20,6 +15,8 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 - `19:30` [ETHCluj Chill & Chat Community Hangout #34](https://lu.ma/5rvaesrn)  
   <sub>ETHCluj · 7 participanți</sub>
+- `20:00` [A Mother for Christmas (Insomnia)](https://lu.ma/9w0b0jqe)  
+  <sub>BICEED</sub>
 
 ### Vineri, 11 decembrie
 
@@ -34,7 +31,7 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Miercuri, 16 decembrie
 
 - `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
-  <sub>Centrul de Cultura Urbana · 40 de participanți</sub>
+  <sub>Centrul de Cultura Urbana · 42 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
@@ -45,11 +42,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-08)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-09)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-08)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-09)
 
 ## Despre
 
@@ -61,4 +58,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 8 decembrie 2026*
+*Actualizat: 9 decembrie 2026*
