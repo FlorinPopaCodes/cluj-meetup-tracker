@@ -6,11 +6,6 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Miercuri, 9 decembrie
-
-- `19:00` [HOT GIRL CHRISTMAS HANGOUT](https://lu.ma/quz5dozv)  
-  <sub>Hot Girl Run Club · 16 participanți</sub>
-
 ### Joi, 10 decembrie
 
 - `19:30` [ETHCluj Chill & Chat Community Hangout #34](https://lu.ma/5rvaesrn)  
@@ -28,10 +23,15 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 - `10:00` [Tura de duminică Cluj](https://lu.ma/hh92u5ls)  
   <sub>Andrei Catinas · 2 participanți</sub>
 
+### Marți, 15 decembrie
+
+- `18:00` [It’s Been An AI-ear](https://lu.ma/jo87mcn8)  
+  <sub>Robert Pop · 23 de participanți</sub>
+
 ### Miercuri, 16 decembrie
 
 - `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
-  <sub>Centrul de Cultura Urbana · 42 de participanți</sub>
+  <sub>Centrul de Cultura Urbana · 45 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
@@ -42,11 +42,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-09)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-10)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-09)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-10)
 
 ## Despre
 
@@ -58,4 +58,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 9 decembrie 2026*
+*Actualizat: 10 decembrie 2026*
