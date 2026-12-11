@@ -6,17 +6,15 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Joi, 10 decembrie
-
-- `19:30` [ETHCluj Chill & Chat Community Hangout #34](https://lu.ma/5rvaesrn)  
-  <sub>ETHCluj · 7 participanți</sub>
-- `20:00` [A Mother for Christmas (Insomnia)](https://lu.ma/9w0b0jqe)  
-  <sub>BICEED</sub>
-
 ### Vineri, 11 decembrie
 
 - `09:00` [YakeBot la Cluj – Stoma Robotics Live](https://lu.ma/rlyzlup1)  
   <sub>Stoma Robotics</sub>
+
+### Sâmbătă, 12 decembrie
+
+- `10:30` [HGRC X #NuEUnMoft](https://lu.ma/54y989a2)  
+  <sub>Hot Girl Run Club · 5 participanți</sub>
 
 ### Duminică, 13 decembrie
 
@@ -26,12 +24,12 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 ### Marți, 15 decembrie
 
 - `18:00` [It’s Been An AI-ear](https://lu.ma/jo87mcn8)  
-  <sub>Robert Pop · 23 de participanți</sub>
+  <sub>Robert Pop · 27 de participanți</sub>
 
 ### Miercuri, 16 decembrie
 
 - `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
-  <sub>Centrul de Cultura Urbana · 45 de participanți</sub>
+  <sub>Centrul de Cultura Urbana · 57 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
@@ -42,11 +40,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-10)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-11)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-10)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-11)
 
 ## Despre
 
@@ -58,4 +56,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 10 decembrie 2026*
+*Actualizat: 11 decembrie 2026*
