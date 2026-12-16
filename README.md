@@ -6,17 +6,12 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Marți, 15 decembrie
-
-- `18:00` [It’s Been An AI-ear](https://lu.ma/jo87mcn8)  
-  <sub>Robert Pop · 36 de participanți</sub>
-
 ### Miercuri, 16 decembrie
 
 - `19:00` [Proiecție de film & discuție: One Flew Over the Cuckoo's Nest (r. Miloš Forman)](https://lu.ma/gl7m4wt7)  
-  <sub>Centrul de Cultura Urbana · 81 de participanți</sub>
+  <sub>Centrul de Cultura Urbana · 94 de participanți</sub>
 - `19:00` [Runity x HGRC x Meron Bakery x Quite Lucky x Something New x Alpin Expe](https://lu.ma/obbwf1nr)  
-  <sub>Runity Run Club · 42 de participanți</sub>
+  <sub>Runity Run Club · 62 de participanți</sub>
 
 ### Duminică, 20 decembrie
 
@@ -27,11 +22,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-15)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-16)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-15)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-16)
 
 ## Despre
 
@@ -43,4 +38,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 15 decembrie 2026*
+*Actualizat: 16 decembrie 2026*
