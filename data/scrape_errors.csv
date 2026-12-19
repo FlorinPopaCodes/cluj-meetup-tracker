@@ -4,3 +4,4 @@ date,source,error_kind,message
 "2026-12-16","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
 "2026-12-17","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
 "2026-12-18","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
+"2026-12-19","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
