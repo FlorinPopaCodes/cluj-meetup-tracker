@@ -1,0 +1,229 @@
+{
+  "geo": [
+    {
+      "api_id": "evt-YFJQe33clPomfuO",
+      "event": {
+        "api_id": "evt-YFJQe33clPomfuO",
+        "calendar_api_id": "cal-XB4ofcwwW0aBEBC",
+        "end_at": "2027-01-14T19:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "SEO Cluj Meetup | Ianuarie",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/32/0b1c09cd-3f22-48b9-9a9f-2c94441b6d15.png",
+        "start_at": "2027-01-14T16:30:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "dizwa5w1",
+        "user_api_id": "usr-R6iGmVAK5iLIQBT",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "city": "Cluj-Napoca",
+          "type": "google",
+          "region": "Județul Cluj",
+          "address": "ORSO - Specialty coffee&Tapas",
+          "country": "Romania",
+          "place_id": "ChIJM13bvIQPSUcRu-Do0YsIgtI",
+          "localized": {
+            "ro": {
+              "city": "Cluj-Napoca",
+              "region": "Județul Cluj",
+              "address": "ORSO - Specialty coffee&Tapas",
+              "country": "România",
+              "city_state": "Cluj-Napoca, România",
+              "sublocality": "Centru",
+              "full_address": "ORSO - Specialty coffee&Tapas, Strada Memorandumului 12, 400394 Cluj-Napoca, România",
+              "region_short": "CJ",
+              "short_address": "Strada Memorandumului 12, Cluj-Napoca"
+            },
+            "en-GB": {
+              "city": "Cluj-Napoca",
+              "region": "Județul Cluj",
+              "address": "ORSO - Specialty coffee&Tapas",
+              "country": "Romania",
+              "city_state": "Cluj-Napoca, Romania",
+              "sublocality": "Old Town",
+              "full_address": "ORSO - Specialty coffee&Tapas, Strada Memorandumului 12, 400394 Cluj-Napoca, Romania",
+              "region_short": "CJ",
+              "short_address": "Strada Memorandumului 12, Cluj-Napoca"
+            },
+            "en": {
+              "full_address": "ORSO - Specialty coffee&Tapas, Strada Memorandumului 12, 400394 Cluj-Napoca, Romania",
+              "short_address": "Strada Memorandumului 12, Cluj-Napoca",
+              "address": "ORSO - Specialty coffee&Tapas",
+              "sublocality": "Old Town",
+              "city": "Cluj-Napoca",
+              "region": "Județul Cluj",
+              "country": "Romania",
+              "city_state": "Cluj-Napoca, Romania",
+              "region_short": "CJ"
+            }
+          },
+          "city_state": "Cluj-Napoca, Romania",
+          "description": "",
+          "sublocality": "Old Town",
+          "country_code": "RO",
+          "full_address": "ORSO - Specialty coffee&Tapas, Strada Memorandumului 12, 400394 Cluj-Napoca, Romania",
+          "region_short": "CJ",
+          "short_address": "Strada Memorandumului 12, Cluj-Napoca",
+          "place_coordinate": {
+            "latitude": 46.769879599999996,
+            "longitude": 23.5869812
+          },
+          "apple_maps_place_id": null,
+          "mode": "shown"
+        },
+        "geo_address_visibility": "public",
+        "coordinate": {
+          "longitude": 23.5869812,
+          "latitude": 46.769879599999996
+        },
+        "waitlist_enabled": true,
+        "waitlist_status": "enabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-XB4ofcwwW0aBEBC",
+        "coordinate": null,
+        "description_short": "SEO & AI Search Meetups in Romania",
+        "end_date": null,
+        "is_verified": false,
+        "location": null,
+        "name": "SEO ROMANIA MEETUP",
+        "personal_user_api_id": null,
+        "slug": "seo-romania",
+        "start_date": null,
+        "website": null,
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": null
+      },
+      "start_at": "2027-01-14T16:30:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-R6iGmVAK5iLIQBT",
+          "name": "Patrik Rojan",
+          "username": "patrik"
+        }
+      ],
+      "guest_count": 16,
+      "ticket_count": 16,
+      "ticket_info": {
+        "price": null,
+        "is_free": true,
+        "max_price": null,
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    },
+    {
+      "api_id": "evt-BQiFEztxTaxAG08",
+      "event": {
+        "api_id": "evt-BQiFEztxTaxAG08",
+        "calendar_api_id": "cal-iqtk6wKGBEo0CGI",
+        "end_at": "2027-05-13T15:00:00.000Z",
+        "event_type": "independent",
+        "hide_rsvp": false,
+        "location_type": "offline",
+        "name": "ETHCluj 2027 \"Ethereum for Everyone\" Conference",
+        "one_to_one": true,
+        "recurrence_id": null,
+        "show_guest_list": true,
+        "social_image_url": "https://images.lumacdn.com/event-social/ei/5dff901b-9fe7-4332-8c4a-a164f3678be6.png",
+        "start_at": "2027-05-12T07:00:00.000Z",
+        "timezone": "Europe/Bucharest",
+        "url": "ETHCluj-2027",
+        "user_api_id": "usr-lYPkti7kLQvStiU",
+        "visibility": "public",
+        "virtual_info": {
+          "has_access": false
+        },
+        "geo_address_info": {
+          "mode": "obfuscated",
+          "city": "Cluj-Napoca",
+          "city_state": "Cluj-Napoca, Romania",
+          "sublocality": "Plopilor",
+          "country": "Romania",
+          "country_code": "RO",
+          "region": "Județul Cluj",
+          "region_short": "CJ"
+        },
+        "geo_address_visibility": "guests-only",
+        "coordinate": {
+          "latitude": 46.77054706012814,
+          "longitude": 23.571139849005714
+        },
+        "waitlist_enabled": false,
+        "waitlist_status": "disabled"
+      },
+      "calendar": {
+        "access_level": "public",
+        "api_id": "cal-iqtk6wKGBEo0CGI",
+        "coordinate": {
+          "longitude": 23.623635,
+          "latitude": 46.77121
+        },
+        "description_short": "“Ethereum for Everyone” is the second edition of ETHCluj Conference happening on 12 -13 May 2027.",
+        "end_date": null,
+        "is_verified": false,
+        "location": {
+          "city": "Cluj-Napoca",
+          "region": "Cluj County",
+          "country": "Romania",
+          "place_id": "ChIJiwtskR8MSUcRixQfMxxgvAs",
+          "timezone": "Europe/Bucharest",
+          "localized": {
+            "ro": {
+              "city": "Cluj-Napoca",
+              "region": "Județul Cluj",
+              "country": "România"
+            }
+          },
+          "country_code": "RO"
+        },
+        "name": "ETHCluj 2027",
+        "personal_user_api_id": null,
+        "slug": "ETHCluj-2027-side-events",
+        "start_date": null,
+        "website": "https://www.ethcluj.org/",
+        "is_personal": false,
+        "personal_user": null,
+        "timezone": "Europe/Bucharest"
+      },
+      "start_at": "2027-05-12T07:00:00.000Z",
+      "hosts": [
+        {
+          "api_id": "usr-lYPkti7kLQvStiU",
+          "name": "ETHCluj",
+          "username": "ETHCluj"
+        }
+      ],
+      "guest_count": 136,
+      "ticket_count": 136,
+      "ticket_info": {
+        "price": {
+          "cents": 5000,
+          "currency": "eur",
+          "is_flexible": false
+        },
+        "is_free": false,
+        "max_price": {
+          "cents": 50000,
+          "currency": "eur"
+        },
+        "require_approval": false
+      },
+      "registration_availability": "open",
+      "waitlist_active": false,
+      "featured_city": null
+    }
+  ],
+  "calendar:turadeduminica": []
+}

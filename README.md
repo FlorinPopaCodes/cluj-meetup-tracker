@@ -6,20 +6,17 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-### Duminică, 20 decembrie
-
-- `10:00` [Tura de mers Cluj](https://lu.ma/mqy7b4i7)  
-  <sub>Andrei Catinas · 4 participanți</sub>
+*Niciun eveniment în următoarele 14 zile.*
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-20)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-21)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-20)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-21)
 
 ## Despre
 
@@ -31,4 +28,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 20 decembrie 2026*
+*Actualizat: 21 decembrie 2026*
