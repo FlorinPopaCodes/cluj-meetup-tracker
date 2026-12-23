@@ -12,11 +12,11 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-22)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-23)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-22)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-23)
 
 ## Despre
 
@@ -28,4 +28,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 22 decembrie 2026*
+*Actualizat: 23 decembrie 2026*
