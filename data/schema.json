@@ -9,6 +9,9 @@
     "calendar_api_id": {
       "first_seen": "2026-05-05"
     },
+    "can_bookmark": {
+      "first_seen": "2026-12-29"
+    },
     "cover_image": {
       "first_seen": "2026-05-05"
     },
@@ -32,6 +35,9 @@
     },
     "hosts": {
       "first_seen": "2026-05-05"
+    },
+    "is_bookmarked": {
+      "first_seen": "2026-12-29"
     },
     "is_manager": {
       "first_seen": "2026-05-05"
