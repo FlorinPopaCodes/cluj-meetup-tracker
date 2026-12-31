@@ -16,3 +16,4 @@ date,source,error_kind,message
 "2026-12-28","calendar:turadeduminica","fetch_failed","Error: HTTP 301 for https://api.lu.ma/url?url=turadeduminica"
 "2026-12-29","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
 "2026-12-30","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
+"2026-12-31","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"

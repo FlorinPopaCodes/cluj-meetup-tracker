@@ -6,17 +6,20 @@ Listă zilnică a evenimentelor din Cluj-Napoca disponibile pe lu.ma, plus eveni
 
 ## Următoarele 14 zile
 
-*Niciun eveniment în următoarele 14 zile.*
+### Joi, 14 ianuarie
+
+- `18:30` [SEO Cluj Meetup \| Ianuarie](https://lu.ma/dizwa5w1)  
+  <sub>Patrik Rojan · 19 participanți</sub>
 
 ## Activitate (ultimele 365 de zile)
 
 ### Evenimente pe zi
 
-![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-30)
+![Evenimente pe zi](assets/heatmap-events.svg?v=2026-12-31)
 
 ### Participanți pe zi
 
-![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-30)
+![Participanți pe zi](assets/heatmap-guests.svg?v=2026-12-31)
 
 ## Despre
 
@@ -28,4 +31,4 @@ Cod: [scripts/](scripts/) · Workflow: [.github/workflows/scrape.yml](.github/wo
 
 ---
 
-*Actualizat: 30 decembrie 2026*
+*Actualizat: 31 decembrie 2026*
