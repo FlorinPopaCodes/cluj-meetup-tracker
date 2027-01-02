@@ -18,3 +18,4 @@ date,source,error_kind,message
 "2026-12-30","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
 "2026-12-31","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
 "2027-01-01","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
+"2027-01-02","calendar:turadeduminica","fetch_failed","Error: Slug turadeduminica did not resolve to a calendar"
